@@ -1,0 +1,9 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+joblib
+streamlit
+xgboost   # optional
+pm4py     # optional (process mining later)
+shap      # optional (explainability)
